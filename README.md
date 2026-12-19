@@ -1,5 +1,27 @@
 # Control de Inventario
 
+**English** · [Español](#español)
+
+## English
+
+Desktop application to manage products, stock and movement history.
+
+The project started as a **WinForms** application and evolved to connect to its own **ASP.NET Core API**. The desktop app consumes HTTP endpoints to create products, add stock, remove stock and check the history.
+
+**Main features**
+- Create, list, search and delete products.
+- Stock in and stock out, with full movement history and low-stock detection.
+- Inventory reports exported to PDF and Excel, and printable inventory list.
+- Domain rules covered by unit tests with xUnit.
+
+**Tech stack:** C#, .NET 8 (WinForms), .NET 10 (API, domain, infrastructure and tests), ASP.NET Core Web API, Entity Framework Core, SQLite, xUnit, ClosedXML, iText.
+
+> The complete documentation (setup, architecture and details) is in Spanish below.
+
+---
+
+## Español
+
 Aplicacion de escritorio para gestionar productos, stock e historial de movimientos.
 
 El proyecto comenzo como una aplicacion **WinForms** y fue evolucionado para conectarse con una **API propia en ASP.NET Core**. La app de escritorio consume endpoints HTTP para crear productos, ingresar stock, descontar stock, eliminar productos y consultar historial. La API persiste la informacion en **SQLite** usando **Entity Framework Core**.
